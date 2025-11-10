@@ -53,7 +53,7 @@ const Navbar = () => {
               <li>Testimonials</li>
             </ul>
 
-            <div className="flex space-x-6">
+            <div className="flex space-x-6 justify-center">
               <a href="#" className=" border px-3 py-2 rounded-md">
                 Sign In
               </a>
