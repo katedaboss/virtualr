@@ -4,8 +4,8 @@ import { checklistItems } from "../constants";
 
 const Workflow = () => {
   return (
-    <div className="mt-20 ">
-      <h2 className=" text-3xl sm:text-5xl lg:text-6xl text-center mt-6 tracking-wide">
+    <div className="mt-20 scroll-mt-20" id="workflow">
+      <h2 className=" text-3xl sm:text-5xl lg:text-6xl text-center mt-6 tracking-wide mb-8">
         Accelerate your{" "}
         <span className="bg-gradient-to-r from-orange-500 to-orange-800 text-transparent bg-clip-text">
           {" "}

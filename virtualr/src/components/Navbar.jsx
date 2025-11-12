@@ -19,10 +19,18 @@ const Navbar = () => {
           </div>
 
           <ul className="hidden lg:flex ml-14 space-x-12">
-            <li>Features</li>
-            <li>Workflow</li>
-            <li>Pricing</li>
-            <li>Testimonials</li>
+            <li>
+              <a href="#features">Features</a>
+            </li>
+            <li>
+              <a href="#workflow">Workflow</a>
+            </li>
+            <li>
+              <a href="#pricing">Pricing</a>
+            </li>
+            <li>
+              <a href="#testimonials">Testimonials</a>
+            </li>
           </ul>
 
           <div className="hidden lg:flex  items-center space-x-12">
@@ -47,19 +55,40 @@ const Navbar = () => {
         {mobileDrawerOpen && (
           <div className="fixed right-0 z-20 flex flex-col lg:hidden p-12 bg-neutral-900 w-full items-center justify-center">
             <ul className="space-y-4 mb-4">
-              <li>Features</li>
-              <li>Workflow</li>
-              <li>Pricing</li>
-              <li>Testimonials</li>
+              <li>
+                <a href="#features" onClick={toggleNavbar}>
+                  Features
+                </a>
+              </li>
+              <li>
+                <a href="#workflow" onClick={toggleNavbar}>
+                  Workflow
+                </a>
+              </li>
+              <li>
+                <a href="#pricing" onClick={toggleNavbar}>
+                  Pricing
+                </a>
+              </li>
+              <li>
+                <a href="#testimonials" onClick={toggleNavbar}>
+                  Testimonials
+                </a>
+              </li>
             </ul>
 
             <div className="flex space-x-6 justify-center">
-              <a href="#" className=" border px-3 py-2 rounded-md">
+              <a
+                href="#"
+                className=" border px-3 py-2 rounded-md"
+                onClick={toggleNavbar}
+              >
                 Sign In
               </a>
               <a
                 href="#"
                 className="bg-gradient-to-r from-orange-400 to-orange-600 rounded-md px-3 py-2"
+                onClick={toggleNavbar}
               >
                 Create an account
               </a>

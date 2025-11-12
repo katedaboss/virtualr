@@ -2,7 +2,7 @@ import { testimonials } from "../constants";
 
 const Testimonials = () => {
   return (
-    <div className="mt-20 tracking-wide">
+    <div className="mt-20 tracking-wide scroll-mt-20" id="testimonials">
       <h2 className="text-center text-3xl sm:text-5xl lg:text-6xl tracking-wide my-10 lg:my-20">
         What people are saying
       </h2>

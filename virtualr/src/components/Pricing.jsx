@@ -3,7 +3,7 @@ import { CheckCircle2 } from "lucide-react";
 
 const Pricing = () => {
   return (
-    <div className="mt-20">
+    <div className="mt-20 scroll-mt-20" id="pricing">
       <h2 className="text-3xl sm:text-5xl lg:text-6xl text-center tracking-wider my-8">
         Pricing
       </h2>

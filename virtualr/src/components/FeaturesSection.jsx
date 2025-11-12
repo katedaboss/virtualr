@@ -1,7 +1,10 @@
 import { features } from "../constants";
 const FeaturesSection = () => {
   return (
-    <div className="relative border-b border-neutral-800 min-h-[800px] mt-20 ">
+    <div
+      className="relative border-b border-neutral-800 min-h-[800px] mt-20 "
+      id="features"
+    >
       <div className="text-center">
         <span className="text-orange-500  bg-neutral-900 rounded-full px-3 py-2">
           FEATURE
