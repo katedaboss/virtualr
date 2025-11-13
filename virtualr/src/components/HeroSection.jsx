@@ -20,11 +20,14 @@ const HeroSection = () => {
       <div className="mt-8">
         <a
           href="#"
-          className="bg-gradient-to-r from-orange-500 to-orange-800 rounded-md px-4 py-3"
+          className="bg-gradient-to-r from-orange-500 to-orange-800 rounded-md px-3 py-2 text-sm sm:px-4 sm:py-3 sm:text-base mr-2"
         >
           Start for free
         </a>
-        <a href="#" className="border rounded-md px-4 py-3 mx-3">
+        <a
+          href="#"
+          className="border rounded-md px-3 py-2 text-sm sm:px-4 sm:py-3 sm:text-base"
+        >
           Documentation
         </a>
       </div>
